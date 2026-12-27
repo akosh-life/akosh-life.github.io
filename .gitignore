@@ -1,0 +1,4 @@
+.DS_Store
+graft/
+# Session notes stay out of this public repository (owner decision, 2026-12-28)
+docs/handoff/
